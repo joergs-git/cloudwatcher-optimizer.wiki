@@ -7,3 +7,5 @@ So far I am pretty confident. If you look at my solo output you'll see that the 
 These are my current k values I found with my little optimizer project.
 
 <img width="671" height="108" alt="Bildschirmfoto 2026-01-28 um 10 43 27" src="https://github.com/user-attachments/assets/bfd2e3c0-c55a-4c07-81ef-a717667eca78" />
+
+Don't forget to read the readme for more insights and how to use it.
